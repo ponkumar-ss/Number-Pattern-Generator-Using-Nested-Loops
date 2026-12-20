@@ -2,6 +2,14 @@
 
 This C mini project prints ten number patterns in the terminal. Choose a pattern, enter a row count from **1 to 9**, and the program prints the result before returning to the menu. Enter **0** to exit.
 
+## Team Members
+
+| Name | Roll Number |
+| --- | --- |
+| AHAMED THAAHAA R | 7376261EC112 |
+| PONKUMAR S S | 7376261EC331 |
+| SANTHOSH D | 7376261EC391 |
+
 ## Build and run
 
 Open a terminal in the folder containing [number_pattern_generator.c](number_pattern_generator.c). With GCC installed, compile the program using the command below.
