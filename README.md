@@ -1,2 +1,41 @@
-# Number-Pattern-Generator-Using-Nested-Loops
-A menu-driven C program that generates 10 number patterns using nested loops, with examples of Floyd’s triangle and the exit option.
+# Number Pattern Generator Using Nested Loops
+
+This C mini project prints ten number patterns in the terminal. Choose a pattern, enter a row count from **1 to 9**, and the program prints the result before returning to the menu. Enter **0** to exit.
+
+## Build and run
+
+Open a terminal in the folder containing [number_pattern_generator.c](number_pattern_generator.c). With GCC installed, compile the program using the command below.
+
+```sh
+gcc -std=c17 -Wall -Wextra number_pattern_generator.c -o pattern
+```
+
+Run `.\pattern.exe` in Windows PowerShell or `./pattern` on Linux or macOS.
+
+## Menu
+
+| Choice | Pattern | Choice | Pattern |
+| --- | --- | --- | --- |
+| 1 | Increasing number triangle | 6 | Binary triangle |
+| 2 | Inverted number triangle | 7 | Palindrome number pyramid |
+| 3 | Repeated number triangle | 8 | Number diamond |
+| 4 | Number pyramid | 9 | Hollow number square |
+| 5 | Floyd’s triangle | 10 | Pascal’s triangle |
+
+## How the nested loops work
+
+A `switch` selects the function for each pattern. The outer loop controls the rows. Inner loops print the spaces and numbers within each row. For a diamond, the program prints the widest row once, then decreases the row width to form the lower half.
+
+## Example run in VS Code
+
+### Floyd’s triangle
+
+Enter `5` and then `4`. Each row contains one more number than the previous row. The counter continues across rows, so the fourth row ends at 10.
+
+![VS Code showing option 5 and four rows of Floyd’s triangle from 1 to 10](pattern5.png)
+
+### Exit
+
+When the menu returns, enter `0`. The program prints “Thank you for using the program!” and exits.
+
+![VS Code showing option 0 and the closing message](exit.png)
