@@ -2,6 +2,13 @@
 
 This C mini project prints ten number patterns in the terminal. Choose a pattern, enter a row count from **1 to 9**, and the program prints the result before returning to the menu. Enter **0** to exit.
 
+## Project Objectives
+
+- Use nested loops to control how many numbers and spaces appear in each row.
+- Compare patterns that restart the counter on each row with patterns that continue counting, such as Floyd’s triangle.
+- Keep each pattern in a separate C function so it can be tested independently.
+- Reject invalid choices and row counts, then let the user try again without restarting the program.
+
 ## Team Members
 
 | Name | Roll Number |
