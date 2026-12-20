@@ -54,3 +54,9 @@ Enter `5` and then `4`. Each row contains one more number than the previous row.
 When the menu returns, enter `0`. The program prints “Thank you for using the program!” and exits.
 
 ![VS Code showing option 0 and the closing message](exit.png)
+
+## Future Enhancements
+
+- Support more than nine rows by adjusting column widths to fit the largest number in each pattern.
+- Check for integer overflow before multiplying coefficients in Pascal’s triangle and warn the user if the requested size is too large.
+- Let users save a pattern as a text file while preserving the spacing shown in the terminal.
